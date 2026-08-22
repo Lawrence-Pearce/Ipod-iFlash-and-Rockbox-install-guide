@@ -155,7 +155,7 @@ Download [the firmware](https://www.rockbox.org/download/byhand.cgi) for you dev
 Before unzipping the firmware, we need to run the iPod patcher. Mount your iPod, then run the following:
 
 ```bash
-wget https://download.rockbox.org/bootloader/ipod/ipodpatcher/linux64/ipodpatcher
+wget https://download.rockbox.org/bootloader/ipod/ipodpatcher/linux64amd64/ipodpatcher
 chmod +x ipodpatcher
 sudo ./ipodpatcher
 ```
